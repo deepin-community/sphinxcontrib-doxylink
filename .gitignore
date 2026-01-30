@@ -1,0 +1,7 @@
+.tox/
+parsing_profile
+*.pyc
+sphinxcontrib_doxylink.egg-info/
+dist/
+build/
+examples/my_lib.tag

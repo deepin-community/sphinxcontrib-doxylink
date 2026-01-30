@@ -1,5 +1,65 @@
-template-repository (1.0-1) unstable; urgency=medium
+sphinxcontrib-doxylink (1.13.0-2) unstable; urgency=medium
 
-  * Initial release
+  * Source only upload 
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Christian Bayle <bayle@debian.org>  Wed, 19 Mar 2025 19:31:06 +0100
+
+sphinxcontrib-doxylink (1.13.0-1) unstable; urgency=medium
+
+  * New upstream version 1.13.0
+  * Add new depedancies, Bump to std 4.7.0, add me uploader
+  * Update copyright file
+  * Update test dependancies, add pytest and testfixtures
+
+ -- Christian Bayle <bayle@debian.org>  Wed, 19 Mar 2025 19:30:52 +0100
+
+sphinxcontrib-doxylink (1.5-2) unstable; urgency=medium
+
+  [ Ondřej Nový ]
+  * d/control: Remove ancient X-Python3-Version field
+  * Use debhelper-compat instead of debian/compat.
+  * d/control: Update Maintainer field with new Debian Python Team
+    contact address.
+  * d/control: Update Vcs-* fields with new Debian Python Team Salsa
+    layout.
+
+ -- Sandro Tosi <morph@debian.org>  Sat, 04 Jun 2022 20:50:18 -0400
+
+sphinxcontrib-doxylink (1.5-1) unstable; urgency=medium
+
+  [ Ondřej Nový ]
+  * d/control: Set Vcs-* to salsa.debian.org
+
+  [ Ghislain Antony Vaillant ]
+  * d/gbp.conf: Sign all tags
+  * d/gbp.conf: Drop pq section
+  * Source future releases from GitHub
+  * New upstream version 1.5
+  * Drop the patch queue, fixed upstream
+  * Drop the packaging for Python 2, dropped upstream
+  * Add new build dependency on doxygen and pytest
+  * Add pybuild setup for running the tests
+  * Run autopkgtests for all supported Python versions
+  * Point the Homepage URI to the GitHub repository
+  * Update the copyright years
+  * Bump the debhelper version to 11
+  * Bump the standards version to 4.1.3
+  * Normalize the package descriptions
+
+ -- Ghislain Antony Vaillant <ghisvail@gmail.com>  Tue, 13 Feb 2018 09:34:57 +0000
+
+sphinxcontrib-doxylink (1.3-2) unstable; urgency=medium
+
+  * Add patch fixing FTBFS with recent versions of pyparsing.
+    Thanks to Paul McGuire for the patch (Closes: #841582)
+  * Upgrade packaging to debhelper 10.
+  * Simplify the packaging testsuite.
+  * Drop superfluous Testsuite field.
+
+ -- Ghislain Antony Vaillant <ghisvail@gmail.com>  Tue, 22 Nov 2016 19:33:50 +0000
+
+sphinxcontrib-doxylink (1.3-1) unstable; urgency=low
+
+  * Initial release. (Closes: #823581)
+
+ -- Ghislain Antony Vaillant <ghisvail@gmail.com>  Fri, 06 May 2016 10:43:10 +0100

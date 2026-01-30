@@ -1,0 +1,12 @@
+Test-Command: set -e
+ ; cp -r examples tests "$AUTOPKGTEST_TMP"
+ ; for py in $(py3versions -r 2>/dev/null)
+ ; do cd "$AUTOPKGTEST_TMP"
+ ; echo "Testing with $py:"
+ ; $py -m pytest -v
+ ; done
+Depends: doxygen,
+         python3-all,
+         python3-sphinxcontrib.doxylink,
+         python3-pytest,
+         python3-testfixtures,
